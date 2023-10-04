@@ -29,7 +29,7 @@ Wiki page links to understand the Java Program.
 - Subscription: 
 - Ticket: 
 - User: 
-- Vehicle: 
+- Vehicle: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Vehicle
   - Airplane: 
   - Bus:
   - Ship:
