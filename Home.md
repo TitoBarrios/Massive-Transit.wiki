@@ -22,8 +22,10 @@ The users can:
 
 ## Index
 Wiki page links to understand the Java Program.
-### Calculator: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Calculator
-### DataCenter: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/DataBase
+### Calculator:
+https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Calculator
+### DataCenter:
+https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/DataBase
 ### Objects:
 - Route: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Route
 - Subscription: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Subscription
@@ -36,7 +38,8 @@ Wiki page links to understand the Java Program.
   - TravelBus: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/TravelBus
 - Product: *Future Feature*
 - Room: *Future Feature*
-### Presenter: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Presenter
+### Presenter:
+https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/Presenter
 ### Less Important Docs
 - Enums
   - VehicleType: https://github.com/TitoBarrios/Basic-Bus-Transportation-Program/wiki/VehicleType
