@@ -16,13 +16,13 @@ This is the parent class of model.Airplane, model.Bus, model.Ship and model.Trav
 # Constructor
 Creates a new vehicle with the data given by the parameters, the lists are created taking into account the constants "MAX_TICKETS" for "tickets" and "MAX_ROUTES for "routes".
 ## Parameters
-- -String **plate**: The plate of the vehicle.
-- -VehicleType **vehicleType**: The type of vehicle (airplane, bus, ship, travel bus).
-- -String **company**: The company that owns this vehicle.
-- -Route[] **routes**: The list of routes that this vehicle can travel.
-- -int **price**: The price of the ticket to travel on this vehicle.
-- -int **capacity**: The maximum amount of people that can travel on this vehicle at the same time.
-- -int **currentCapacity**: The amount of people that are travelling on this vehicle.
+- String **plate**: The plate of the vehicle.
+- VehicleType **vehicleType**: The type of vehicle (airplane, bus, ship, travel bus).
+- String **company**: The company that owns this vehicle.
+- Route[] **routes**: The list of routes that this vehicle can travel.
+- int **price**: The price of the ticket to travel on this vehicle.
+- int **capacity**: The maximum amount of people that can travel on this vehicle at the same time.
+- int **currentCapacity**: The amount of people that are travelling on this vehicle.
 # Methods
 ## + void deleteTicket
 Deletes the ticket selected by the parameter.
