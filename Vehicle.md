@@ -55,7 +55,7 @@ Returns the plate of the vehicle.
 ## + VehicleType getVehicleType
 Returns the type of the vehicle.
 - return
-**vehicleType**: he type of vehicle (airplane, bus, ship, travel bus).
+**vehicleType**: The type of vehicle (airplane, bus, ship, travel bus).
 ## + String getCompany
 Returns the company of the vehicle
 - return
@@ -70,12 +70,12 @@ Returns the list of tickets that were sold by this vehicle.
 **tickets**: The list of tickets sold by this vehicle.
 ## + int getPrice
 Returns the price of the ticket to travel on this vehicle.
-- reutrn
+- return
 **price**: The price of the ticket to travel on this vehicle.
 ## + int getCapacity
 Returns the maximum capacity of people that can travel at the same time on this vehicle.
 - return
-**capacity**:The maximum amount of people that can travel on this vehicle at the same time.
+**capacity**: The maximum amount of people that can travel on this vehicle at the same time.
 ## + int getCurrentCapacity
 Returns the current amount of people travelling in this vehicle at the moment.
 - return
