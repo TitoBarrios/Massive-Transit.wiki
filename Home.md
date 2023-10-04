@@ -1,4 +1,4 @@
-# Basic Transportation Program V 1.2 - Home Wiki
+# Basic Transportation Program V1.2 - Home Wiki
 ## What is this repository about?
 This repository includes a Java POO program that lets the costumers to buy tickets and consult the different routes of the vehicles created by the administrator and a website that only uses JS code and is not working at the moment. 
 
