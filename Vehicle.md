@@ -1,6 +1,6 @@
 This class represents an object "Vehicle" that can transport passengers and has a plate, a type, a company, a price, capacity and an availability. Also has a list of routes and the tickets created for this object.
 This is the parent class of model.Airplane, model.Bus, model.Ship and model.TravelBus.
-# Atributtes
+# Atrtibutes
 - -String **plate**: The plate of the vehicle.
 - -VehicleType **vehicleType**: The type of vehicle (airplane, bus, ship, travel bus).
 - -String **company**: The company that owns this vehicle.
