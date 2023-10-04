@@ -1,4 +1,4 @@
-This class represents an object "User" that can interact with the program, it has a name, a passowrd and a wallet. Also has a list of the tickets that bougth by him and a list of the subscriptions that the user has subscribed to.
+This class represents an object "User" that can interact with the program, it has a name, a password and a wallet. Also has a list of the tickets that were bougth by the user and a list of the subscriptions that the user has subscribed to.
 # Attributes
 - -String **name**: The user's name.
 - -String **password**: The user's non-encrypted password.
