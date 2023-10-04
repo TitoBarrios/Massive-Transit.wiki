@@ -14,7 +14,7 @@ This is the parent class of model.Airplane, model.Bus, model.Ship and model.Trav
 - -final static int **MAX_ROUTES**: The maximum amount of routes that this vehicle can travel.
 
 # Constructor
-Creates a new vehicle with the data given by the parameters, the lists are created taking into account the constants "MAX_TICKETS" for "tickets" and "MAX-ROUTES for "routes".
+Creates a new vehicle with the data given by the parameters, the lists are created taking into account the constants "MAX_TICKETS" for "tickets" and "MAX_ROUTES for "routes".
 ## Parameters
 - -String **plate**: The plate of the vehicle.
 - -VehicleType **vehicleType**: The type of vehicle (airplane, bus, ship, travel bus).
