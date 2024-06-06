@@ -70,6 +70,6 @@ Changes the availability state of the route.
 - Parameters
   - **boolean** isAvailable: The new boolean.
 
-## + String info
+### + String info
 Creates a string with all the information needed to know the route.
 - Returns: The string with the route's details.
