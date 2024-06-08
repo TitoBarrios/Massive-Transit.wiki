@@ -1,31 +1,61 @@
-This class represents an object "Subscription" that charge the user and creates automatically the ticket that the user is subscribed for. It has a day of the week, the type of the vehicle, the number of the vehicle on the datacenter's list and the number on the vehicle "routes" list of the entry and exit route to create the ticket.
-# Attributes
-- -DayOfWeek **dayOfWeek**: The day of the week that this subscription will buy the ticket automatically.
-- -VechicleType **vehicleType**: The type of vehicle to buy the ticket for.
-- -int **vehicleArrayNumber**: The number of the vehicle in the data center list.
-- -int **routeEntryArrayNumber**: The number of the route where the user is going to enter to the vehicle.
-- -int **routeExitArrayNumber**: The number of the route where the user is going to leave the vehicle
-# Constructor
-Creates a new subscription with the data given by the parameters.
+This class represents an object "Subscription" that charge the user and creates automatically the ticket that the user is subscribed for using the information provided by the constructor.
+
+## Attributes
+- **User** subscriber: The subscriber of this subscription.
+- **Route[]** routes: The entry and exit of the route sequence to buy the ticket.
+- **DayOfWeek** dayOfWeek: The day of the week that this subscription will buy the ticket automatically.
+- **RouteSequence** routeSeq: The route sequence where the user subscribed.
+- **ArrayList<Ticket>** bought: The tickets bought by this subscription.
+
+## Constructor
+### Subscription(User subscriber, DayOfWeek dayOfWeek, RouteSequence routeSeq, Route[] routes)
+Creates a new subscription with the data given by the parameters and adds the subscription to the user.
 - Parameters
-  - DayOfWeek **dayOfWeek**: The day of the week that this subscription will buy the ticket automatically.
-  - VechicleType **vehicleType**: The type of vehicle to buy the ticket for.
-  - int **vehicleArrayNumber**: The number of the vehicle in the data center list.
-  - int **routeEntryArrayNumber**: The number of the route where the user is going to enter to the vehicle.
-  - int **routeExitArrayNumber**: The number of the route where the user is going to leave the vehicle
-# Methods
-## + DayOfWeek getDayOfWeek
+  - **User** subscriber: The subscriber of this subscription.
+  - **DayOfWeek** dayOfWeek: The day of the week that this subscription will buy the ticket automatically.
+  - **RouteSequence** routeSeq: The route sequence where the user subscribed.
+  - **Route[]** routes: The entry and exit of the route sequence to buy the ticket.
+
+## Methods
+### + void add
+Adds a ticket to the list "bought".
+- Parameters:
+  - **Ticket** ticket: The ticket to be added.
+
+### + User getSubscriber
+Returns the subscriber of this subscription.
+- Returns: The subscriber.
+
+### + DayOfWeek getDayOfWeek
 Returns the day of week that the subscription is using to create the tickets.
-- return **dayOFWeek**: The day of the week that this subscription will buy the ticket automatically.
-## + VehicleType getVehicleType
-Returns the type of vehicle that the subscription is using to buy the ticket.
-- return **vehicleType**: The type of vehicle to buy the ticket for.
-## + int getVehicleArrayNumber
-Returns the number of the vehicle in the data center list.
-- return **vehicleArrayNumber**: The number of the vehicle in the data center list.
-## + int getRouteEntryArrayNumber
-Returns the number of the route where the user is going to enter the vehicle in the list "routes" of the vehicle.
-- return **routeEntryArrayNumber**: The number of the route where the user is going to enter to the vehicle.
-## + int getRouteExitArrayNumber
-Returns the number of the route where the user is going to leave the vehicle in the list "routes" of the vehicle.
-- return **routeExitArrayNumber**: The number of the route where the user is going to leave the vehicle
+- Returns: The day of the week that this subscription will buy the ticket automatically.
+
+### + void setDayOfWeek
+Replaces the day of week used to buy the tickets.
+- Parameters
+  - **DayOfWeek** dayOfWeek: The day of week when the subscription buy the tickets.
+
+### + RouteSequence getRouteSequence
+Returns the route sequence used to buy the tickets.
+- Returns: The route sequence used to buy the tickets.
+
+### + void setRouteSequence
+Replaces the current route sequence with another one.
+- Parameters
+  - **RouteSequence** routeSeq: The new route sequence to buy tickets.
+
+### + Route[] getRoutes
+Returns the array "routes".
+- Returns: The array "routes".
+
+### + void setRoutes
+Replaces the current array "routes" with another one.
+- Parameters
+  - **Route[]** routes: The new array to replace "routes".
+
+### + Ticket[] getTickets
+Creates a new array from the list "bought" and returns it.
+- Returns: The new array created from the list "bought".
+
+### + void delete
+Deletes this object from the user's array "subscriptions".
