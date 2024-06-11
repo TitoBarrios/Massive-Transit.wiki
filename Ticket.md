@@ -1,46 +1,125 @@
-This class represents the object "Ticket" which is the object that the user is going to buy to travel. It has a name, an owner, a vehicle and availability. Also has a list of dates and a list of the number of the routes in the vehicle's "routes" list.
-# Attributes
-- -String **name**: The name of the ticket, it is automatically created.
-- -User **owner**: The user that bought the ticket.
-- -LocalDateTime[] **dates**: List of starting and expiration date of the ticket.
-- -Vehicle **vehicle**: The vehicle where the owner is going to use this ticket.
-- -int[] **routesNumber**: List of entry and exit numbers of routes in the routes list of the vehicle.
-- -boolean **availability**: Current ticket availability (working, expired).
-- +static final int **MAX_DATES**: Maximum number of dates in the list "dates".
-- +static final int **MAX_ROUTES_NUMBER**: Maximum number of routes int the list "routesNumber".
-# Constructor
-Creates a new ticket with the data given by the parameters, the lists are created taking into account the constants "MAX_DATES" for "dates" and "MAX_ROUTES_NUMBER" for "routesNumber".
+This class represents the object "Ticket" which is the object that the user is going to use to travel. 
+
+## Attributes
+- **User** buyer: The user that bought the ticket.
+- **User** owner: The user that owns the ticket.
+- **Vehicle** vehicle: The vehicle where the owner is going to use this ticket.
+- **Routes[]** routes: List of entry and exit routes.
+- **Coupon** coupon: The coupon used to buy this ticket.
+- **String** name: The name of the ticket, it is automatically created.
+- **int[]** price: The paid and real price.
+- **boolean** isAvailable: Current ticket availability.
+- **Subscription** subscription: If the ticket was bought by a subscription, this object will contain that subscription.
+
+## Enums
+- **PriceType**
+  - PAID
+  - REAL
+
+## Constructor
+### Ticket(User owner, User buyer, Coupon coupon, Vehicle vehicle, Route[] routes)
+Creates a new ticket with the data given by the parameters, initializes the required variables and refreshes the availability status.
 - Parameters
-  - User **owner**: The user that bought the ticket.
-  - Vehicle **vehicle**: The vehicle where the user is going to use this ticket.
-  - LocalDateTime **startingDate**: The date when the ticket is going to be used, the first object in the list "dates".
-  - LocalDateTime **expirationDate**: The date when the ticket expires, the second and last object in the list "dates".
-  - int **routeEntry**: The number of the route where the user is going to enter in the vehicle in the list "routes" of the vehicle, the first object in the list "routesNumber".
-  - int **routeExit**: The number of the route where the user is going to leave the vehicle in the list "routes" of the vehicle, the second and last object in the list "routesNumber".
-# Methods
-## + void setName
+  - **User** owner: The user that owns the ticket.
+  - **User** buyer: The user that bought the ticket.
+  - **Coupon** coupon: The coupon used to buy this ticket.
+  - **Vehicle** vehicle: The vehicle where the user is going to use this ticket.
+  - **Routes[]** routes: List of entry and exit routes.
+
+### Ticket(User owner, User buyer, Coupon coupon, Vehicle vehicle, Route[] routes)
+Creates a new ticket with the data given by the parameters, initializes the required variables and refreshes the availability status.
+- Parameters
+  - **User** owner: The user that owns the ticket.
+  - **User** buyer: The user that bought the ticket.
+  - **Coupon** coupon: The coupon used to buy this ticket.
+  - **Vehicle** vehicle: The vehicle where the user is going to use this ticket.
+  - **Routes[]** routes: List of entry and exit routes.
+  - **Subscription** subscription: If the ticket was bought by a subscription, this object will contain that subscription.
+
+## Methods
+### - void initialize
+Initializes all the variables required such as: entry, name, price. Then, adds the current ticket to tickets list of the relevant objects.
+
+### + void refresh
+Changes the current availability status according to the entry and exit dates.
+
+### + User getBuyer
+Returns the user that bought the ticket.
+- Returns: The user that bought the ticket.
+
+### + void setBuyer
+Changes the buyer of the ticket.
+- Parameters:
+  - **User** buyer: The new person who bought the ticket.
+
+### + User getOwner
+Returns the user that owns the ticket.
+- Returns: The user that owns the ticket.
+
+### + void setOwner
+Changes the owner of the ticket.
+- Parameters:
+  - **User** owner: The new owner of the ticket.
+
+### + Vehicle getVehicle
+Returns the vehicle where the ticket is going to be used.
+- Returns: The vehicle where the wicket is going to be used.
+
+### void setVehicle
+Changes the vehicle where the ticket is going to be used.
+- Parameters
+  - **Vehicle** vehicle: The vehicle where the ticket is going to be used.
+
+### + Route[] getRoutes
+Returns the entry and exit routes list.
+- Returns: A routes list containing the entry and exit routes.
+
+### + void setRoutes
+Changes the "routes" list.
+- Parameters:
+  - **Route[]** routes: The new routes list.
+
+### + Coupon getCoupon
+Returns the coupon used to buy the ticket.
+- Returns: The coupon used to buy the ticket.
+
+### + void setCoupon
+Changes the coupon used to buy the ticket.
+- Parameters:
+  - **Coupon** coupon: The new coupon used to buy the ticket.
+
+### + String getName
+Returns the ticket's name.
+- Returns: The name of the ticket.
+
+### + void setName
 Changes the name of the ticket.
 - Parameters
   - String **name**: The new name of the ticket.
-## + void setAvailability
-Changes the availability of the ticket (working, expired).
-- Parameters
-  - boolean **availability**: The new availability state of the ticket.
-## + String getname
-Returns the ticket's name.
-- return **name**: The name of the ticket.
-## + User getOwner
-Returns the user that bought the ticket.
-- return **owner**: The user that bougth the ticket.
-## + LocalDateTime[] getDates
-Returns the list of dates when the ticket is going to be used and expire.
-- return **dates**: List of starting and expiration date of the ticket.
-## + Vehicle getVehicle
-Returns the vehicle where the ticket is going to be used.
-- return **vehicle**: The vehicle where the wicket is going to be used.
-## + int[] getRoutesNumber
-Returns the list of entry and exit numbers of routes in the routes list of the vehicle.
-- return **routesNumber**: The list of entry and exit numbers of routes in the routes list of the vehicle.
-## + boolean getAvailability
+
+### + int[] getPrice
+Returns the price list containing the paid and the real price of the ticket.
+- Returns: The price list.
+
+### + void setPrice
+Changes the price list.
+- Parameters:
+  - **int[]** price: The new price list.
+
+### + boolean isAvailable
 Returns the current availability of the ticket.
-- return **availability**: Current ticket availability (working, expired).
+- Returns: Current ticket availability.
+
+### + void setAvailable
+Changes the availability status of the ticket.
+- Parameters
+  - boolean **available**: The new availability state of the ticket.
+
+### + Subscription getSubscription
+Returns the subscription that bought the ticket.
+- Returns: The subscription that bought the ticket.
+
+### + void setSubscription
+Changes the subscription that bought the ticket.
+- Parameters:
+  - **Subscription** subscription: The subscription that bought the ticket.
