@@ -12,8 +12,8 @@ This class represents an object "User" who inherits from the object "Account" th
 ### User(String id, String password)
 Creates a new user with the data given by the parameters, initializes every list and initializes lastCheck with the current date.
 - Parameters
-- **String** id: The user's name.
-- **String** password: The user's encrypted password.
+  - **String** id: The user's name.
+  - **String** password: The user's encrypted password.
 
 ## Methods
 ### + void refresh
