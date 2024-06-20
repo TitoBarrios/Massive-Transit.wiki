@@ -26,8 +26,6 @@ Adds a ticket to the "tickets" list and calculates its revenue.
 - Parameters
   - **Ticket** ticket: The ticket that is going to be added.
 
-### + UseThis class represents an object "Company" who inherits from the object "Account" that can interact with the program.
-
 ## Attributes
 - **ArrayList<Vehicle>** vehicles: The list that contains every vehicle that the company owns.
 - **ArrayList<RouteSequence>** routeSeqs: The list of every route sequence that the company has created.
