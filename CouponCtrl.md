@@ -1,5 +1,4 @@
-
-This class is used to control anything about the admin and its interactions with the program.
+This class is used to control anything about the company coupons.
 
 ## Attributes
 - **Company** company: Current logged-in company.
