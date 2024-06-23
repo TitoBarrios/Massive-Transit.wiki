@@ -12,10 +12,7 @@ This class is used on a static way so it doesn't need constructor.
 
 ## Methods
 ### + static void initialize
-This method initializes the class archive so it can be used correctly. 
-- Parameters
-  - **Vehicle[]** vehicles: The vehicles selectable list.
-- Returns: The vehicle selected by the company.
+This method initializes the class archive so it can be used correctly.
 
 ### + static void store
 Adds an admin object to the "admins" list.
