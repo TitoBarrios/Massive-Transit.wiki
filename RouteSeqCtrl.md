@@ -40,4 +40,6 @@ Shows a menu to select the number of stops that a route sequence will have.
 
 ### + int[] selectIntervals
 Shows a menu to wirte the amount of minutes that a vehicle lasts from one stop to the next one.
+- Parameters
+  - **int** stops: The amount of stops.
 - Returns: The list of intervals in minutes.
