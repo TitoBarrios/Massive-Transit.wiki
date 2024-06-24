@@ -11,5 +11,5 @@ Refreshes the data for the current date.
   - **LocalDateTime** lastCheck: The last time this "revenue" list was checked.
 
 ### + static int[] appRevenue
-Calculates the revenue of the whole app
+Calculates the revenue of the whole app.
 - Returns: The revenue data list of the whole app.
