@@ -25,7 +25,7 @@ Sets the new routes where the coupon is applicable.
 ### + static void deleteObjects
 Deletes every applicable object from the lists of a coupon.
 - Parameters
-  - **Coupon** coupon: The coupon to be editted.
+  - **Coupon** coupon: The coupon to be edited.
 
 ### + static void deleteCouponFromObjects
 Deletes a coupon from the list "coupons" of every applicable object.
