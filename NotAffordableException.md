@@ -1,4 +1,4 @@
-This class extends the java "Exception" class, it throws when there is not enogh money to buy a ticket.
+This class extends the java "Exception" class, it throws when there is not enough money to buy a ticket.
 
 ## Constructor
 ### NotAffordableException(String message)
