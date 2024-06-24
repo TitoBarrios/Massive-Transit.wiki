@@ -1,4 +1,4 @@
-This class is being used to manage the the revenue in the program.
+This class is being used to manage the revenue in the program.
 
 ## Constructor
 This class is used on a static way, so it has the default constructor.
